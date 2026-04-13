@@ -1,0 +1,8 @@
+com/mycompany/msgprocesssystem1/AisWebSocketService.class
+com/mycompany/msgprocesssystem1/SecondaryController.class
+com/mycompany/msgprocesssystem1/PrimaryController.class
+com/mycompany/msgprocesssystem1/App.class
+com/mycompany/msgprocesssystem1/RabbitMQService.class
+com/mycompany/msgprocesssystem1/AisWebSocketService$1.class
+com/mycompany/msgprocesssystem1/ProducerSystemController.class
+com/mycompany/msgprocesssystem1/ConfigLoader.class

@@ -1,0 +1,5 @@
+com/mycompany/msgprocesssystem2/PrimaryController.class
+com/mycompany/msgprocesssystem2/ConsumerSystemController.class
+com/mycompany/msgprocesssystem2/App.class
+com/mycompany/msgprocesssystem2/SecondaryController.class
+com/mycompany/msgprocesssystem2/RabbitMQService.class
